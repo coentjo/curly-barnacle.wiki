@@ -1,1 +1,2 @@
 - [Langchain](https://github.com/langchain-ai/langchain)
+- [GitHub integration](https://python.langchain.com/docs/integrations/toolkits/github) tool with Langchain
